@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <main>
+        <form action="" >
+        
+            <h2>Formulário N1</h2>
+        
+        <fieldset>
+            
+            <legend> Preencha os campos abaixo</legend>
+        
+             <div>
+             <label for="nome">Nome:</label>
+             <input type="text" name="nome" id="nome" placeholder="Digite seu nome aqui">
+             </div>
+             
+             <div>
+                <label for="email">E-mail:</label>
+                <input type="email" name="email" id="email" placeholder="exemplo@email.com">
+             </div>
+             
+             <div>
+                <label for="senha">Senha:</label>
+                <input type="password" name="senha" id="senha" placeholder="Digite sua senha">
+                
+                <div>
+                   <label for="dataDenascimento">Data de nascimento</label>
+                   <input type="date" name="dataDeNascimento">
+                </div>
+                
+                <div>
+                <label for="nomeDaMae">Nome da Mãe:</label>
+                <input type="text" name="nomeDaMae" id="nomeDaMae" placeholder=" digite o nome da sua mãe">
+                </div>
+                
+                <div>
+                    <label for="estado">Estado:</label>
+                    <select name="estado" id="estado">
+                    <option value="AC">AC</option>
+                    <option value="CE">CE</option>
+                    <option value="PI">PI</option>
+                    <option value="RJ">RJ</option>
+                    <option value="BA">BA</option>
+                    <option value="ES">ES</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <label for="tamanho">Tamanho da Roupa:</label>
+                    <select name="tamanho" id="tamanho">
+                    <option value="P">P</option>
+                    <option value="M">M</option>
+                    <option value="G">G</option>
+                    <option value="GG">GG</option>
+                    </select>
+                </div>
+       
+    </fieldset>
+        <fieldset>
+           
+            <legend>
+            Marque a sua faixa etária
+           </legend>
+          
+           <div>
+        <input type="checkbox" name="18-25" id="18-25">
+        <label for="18-25">18-25</label>
+           </div>
+        
+           <div>
+            <input type="checkbox" name="26-30" id="26-30">
+            <label for="26-30">26-30</label>
+           </div>
+           
+           <div>
+            <input type="checkbox" name="30-35" id="30-35">
+            <label for="30-35">30-35</label>
+           </div>
+        </fieldset>
+        
+        <fieldset>
+            
+            <legend> Selecione seu gênero</legend>
+        
+        <div>
+            <input type="radio" name="Genero" id="masculino">
+           <label for="masculino">Masculino</label>
+        </div>
+        
+        <div>
+            <input type="radio" name="Genero" id="Feminino">
+            <label for="Feminino">Feminino</label>
+        </div>
+
+        <div>
+            <input type="radio" name="Genero" id="naoInformar">
+            <label for="naoInformar">Prefiro não informar</label>
+        </div>
+        </fieldset>
+
+    </form>
+
+    </main>
+
+
+</body>
+</html>
